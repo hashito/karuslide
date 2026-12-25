@@ -15,7 +15,7 @@ Windows 用の軽いプレゼンテーション作成アプリです。.pptx 形
 
 ### すぐ使う
 
-`dist\KaruSlide-1.4.0.zip` を好きな場所に展開し、中の `karuslide.exe` をダブルクリックします。インストールは要りません（Windows 10/11 に入っている .NET Framework 4.7.2 で動きます）。
+[Releases](https://github.com/hashito/karuslide/releases/latest) の ZIP を好きな場所に展開し、中の `karuslide.exe` をダブルクリックします。インストールは要りません（Windows 10/11 に入っている .NET Framework 4.7.2 で動きます）。
 
 ### 画面の使い方
 
@@ -100,7 +100,7 @@ Microsoft、PowerPoint は米国 Microsoft Corporation の米国およびその�
 
 かるスライドは [MIT ライセンス](LICENSE)のオープンソース ソフトウェアです。著作権は株式会社ハシトシステムにあります。
 
-- 入手: Microsoft Store では審査中です。それまではソースからビルドして使えます。
+- 入手: [GitHub の Releases](https://github.com/hashito/karuslide/releases/latest) から ZIP をダウンロードして展開し、`karuslide.exe` を起動します。Microsoft Store では審査中です
 - 不具合の報告・要望は GitHub の Issues へ。直してくれる場合は Pull Request を歓迎します（大きな変更は先に Issue で相談してください）
 - セキュリティの問題は Issues に書かず、GitHub の「Security」→「Report a vulnerability」から知らせてください
 - MIT ライセンスが許すのはコードの利用です。アプリの名前とアイコンは、改変版を配るときは別のものに変えてください

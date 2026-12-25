@@ -16,7 +16,7 @@ if (Test-Path $zip) { Remove-Item $zip -Force }
 New-Item -ItemType Directory -Force $out | Out-Null
 $bin = Join-Path $root 'src\Hakushi\bin\Release\net472'
 Copy-Item (Join-Path $bin 'karuslide.exe'), (Join-Path $bin 'karuslide.exe.config') $out
-Copy-Item (Join-Path $root 'README.md'), (Join-Path $root 'CHANGELOG.md') $out
+Copy-Item (Join-Path $root 'README.md'), (Join-Path $root 'CHANGELOG.md'), (Join-Path $root 'LICENSE') $out
 @"
 かるスライド $version
 
