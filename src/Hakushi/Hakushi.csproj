@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>karuslide</AssemblyName>
+    <RootNamespace>Hakushi</RootNamespace>
+    <Product>かるスライド (Karu Slide)</Product>
+    <Company>かるシリーズ</Company>
+    <AssemblyTitle>かるスライド</AssemblyTitle>
+    <Description>Lightweight presentation editor for Windows</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>Hakushi.Program</StartupObject>
+    <ApplicationIcon>Assets/karuslide.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Printing" />
+    <Reference Include="ReachFramework" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <InternalsVisibleTo Include="Hakushi.Tests" />
+    <Resource Include="Assets/karuslide.ico" />
+    <EmbeddedResource Include="..\..\docs\ai.md" LogicalName="ai.md" />
+    <EmbeddedResource Include="i18n\*.txt" LogicalName="i18n.%(Filename).txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+{
+  "_note": "MSIX の ID。Partner Center →「製品 ID」ページの値（Store ID 9P03WVTSTMVL）。秘密情報ではない。表示名と説明は言語ごと（resources.pri に入れる）。en-US の名前を Partner Center で予約していないと提出で弾かれるので、そのときは en-US.displayName を「かるスライド」に戻す",
+  "identityName": "hashito.44982C8558CCC",
+  "publisher": "CN=C795C21A-10BF-4CE2-964B-7BE1624C65BA",
+  "publisherDisplayName": "hashito",
+  "storeId": "9P03WVTSTMVL",
+  "executable": "karuslide.exe",
+  "packageFileName": "KaruSlide",
+  "resources": {
+    "ja-JP": {
+      "displayName": "かるスライド",
+      "description": "軽くて速いプレゼンテーション アプリ。スライドの作成・発表・PDF / 画像 / 動画の書き出しができ、AI からコマンドで操作できます。",
+      "fileTypeName": "プレゼンテーション"
+    },
+    "en-US": {
+      "displayName": "Karu Slide",
+      "description": "A light, fast presentation app. Create and present slides, export to PDF, images or video, and drive every command from AI.",
+      "fileTypeName": "Presentation"
+    }
+  },
+  "fileTypes": [".pptx", ".pptm"]
+}

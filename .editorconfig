@@ -1,0 +1,10 @@
+root = true
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+[*.cs]
+indent_style = space
+indent_size = 4
+csharp_preserve_single_line_statements = true
+csharp_preserve_single_line_blocks = true
